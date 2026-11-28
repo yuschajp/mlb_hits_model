@@ -1,0 +1,14 @@
+away,home,cls,kick,model,market,edge,side,bet_line,dir,spread_size,neutral,playable,flag,date,actual_home,actual_away,actual_margin,result
+Florida,Florida State,FBS,15:30,-0.2,6.5,-6.7,Florida State,6.5,DOG,6.5,False,True,,2026-11-27,10.0,26.0,16.0,L
+West Virginia,Utah,FBS,21:00,-22.0,-26.25,4.3,West Virginia,26.25,DOG,26.25,False,True,RE-CHECK-LINE,2026-11-27,52.0,28.0,-24.0,W
+Tulsa,UTSA,FBS,12:00,-3.0,1.25,-4.2,UTSA,1.25,DOG,1.25,False,True,RE-CHECK-LINE,2026-11-27,28.0,22.0,-6.0,W
+Buffalo,Akron,FBS,12:00,11.3,7.5,3.8,Buffalo,-7.5,FAV,7.5,False,False,BLIND-SPOT NY-RESTRICTED,2026-11-27,9.0,17.0,8.0,W
+Texas,Texas A&M,FBS,19:30,7.5,11.25,-3.7,Texas A&M,11.25,DOG,11.25,False,False,,2026-11-27,6.0,16.0,10.0,W
+North Dakota State,San José State,FBS,15:30,11.5,8.25,3.3,North Dakota State,-8.25,FAV,8.25,False,False,BLIND-SPOT,2026-11-27,31.0,38.0,7.0,L
+Mississippi State,Ole Miss,FBS,12:00,-14.5,-17.5,3.0,Mississippi State,17.5,DOG,17.5,False,False,,2026-11-27,41.0,17.0,-24.0,L
+Minnesota,Wisconsin,FBS,19:30,-11.2,-9.0,-2.2,Wisconsin,-9.0,FAV,9.0,False,False,,2026-11-27,28.0,5.0,-23.0,W
+App State,South Alabama,FBS,15:00,-5.0,-3.0,-2.0,South Alabama,-3.0,FAV,3.0,False,False,BLIND-SPOT,2026-11-27,20.0,13.0,-7.0,W
+Nebraska,Iowa,FBS,12:08,-5.1,-3.5,-1.6,Iowa,-3.5,FAV,3.5,False,False,,2026-11-27,31.0,7.0,-24.0,W
+Toledo,Ohio,FBS,12:00,1.7,3.0,-1.3,Ohio,3.0,DOG,3.0,False,False,,2026-11-27,31.0,34.0,3.0,P
+Air Force,New Mexico,FBS,16:30,-7.7,-6.75,-0.9,New Mexico,-6.75,FAV,6.75,False,False,,2026-11-27,42.0,19.0,-23.0,W
+Temple,Memphis,FBS,15:30,-18.3,-18.5,0.2,Temple,18.5,DOG,18.5,False,False,BLIND-SPOT,2026-11-27,31.0,35.0,4.0,W
