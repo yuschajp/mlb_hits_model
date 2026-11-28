@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27",
+  "generated_at": "2026-11-28",
   "hits": {
     "today_count": 0,
     "total_graded": 5225,
@@ -1680,172 +1680,15 @@
     "history": []
   },
   "cfb": {
-    "today_count": 13,
-    "total_graded": 1266,
-    "board": [
-      {
-        "away": "Florida",
-        "home": "Florida State",
-        "cls": "FBS",
-        "model": -0.2,
-        "market": 6.5,
-        "edge": -6.7,
-        "side": "Florida State",
-        "dir": "DOG",
-        "playable": true,
-        "flag": ""
-      },
-      {
-        "away": "West Virginia",
-        "home": "Utah",
-        "cls": "FBS",
-        "model": -22.0,
-        "market": -26.25,
-        "edge": 4.3,
-        "side": "West Virginia",
-        "dir": "DOG",
-        "playable": true,
-        "flag": "RE-CHECK-LINE"
-      },
-      {
-        "away": "Tulsa",
-        "home": "UTSA",
-        "cls": "FBS",
-        "model": -3.0,
-        "market": 1.25,
-        "edge": -4.2,
-        "side": "UTSA",
-        "dir": "DOG",
-        "playable": true,
-        "flag": "RE-CHECK-LINE"
-      },
-      {
-        "away": "Buffalo",
-        "home": "Akron",
-        "cls": "FBS",
-        "model": 11.3,
-        "market": 7.5,
-        "edge": 3.8,
-        "side": "Buffalo",
-        "dir": "FAV",
-        "playable": false,
-        "flag": "BLIND-SPOT NY-RESTRICTED"
-      },
-      {
-        "away": "Texas",
-        "home": "Texas A&M",
-        "cls": "FBS",
-        "model": 7.5,
-        "market": 11.25,
-        "edge": -3.7,
-        "side": "Texas A&M",
-        "dir": "DOG",
-        "playable": false,
-        "flag": ""
-      },
-      {
-        "away": "North Dakota State",
-        "home": "San Jos\u00e9 State",
-        "cls": "FBS",
-        "model": 11.5,
-        "market": 8.25,
-        "edge": 3.3,
-        "side": "North Dakota State",
-        "dir": "FAV",
-        "playable": false,
-        "flag": "BLIND-SPOT"
-      },
-      {
-        "away": "Mississippi State",
-        "home": "Ole Miss",
-        "cls": "FBS",
-        "model": -14.5,
-        "market": -17.5,
-        "edge": 3.0,
-        "side": "Mississippi State",
-        "dir": "DOG",
-        "playable": false,
-        "flag": ""
-      },
-      {
-        "away": "Minnesota",
-        "home": "Wisconsin",
-        "cls": "FBS",
-        "model": -11.2,
-        "market": -9.0,
-        "edge": -2.2,
-        "side": "Wisconsin",
-        "dir": "FAV",
-        "playable": false,
-        "flag": ""
-      },
-      {
-        "away": "App State",
-        "home": "South Alabama",
-        "cls": "FBS",
-        "model": -5.0,
-        "market": -3.0,
-        "edge": -2.0,
-        "side": "South Alabama",
-        "dir": "FAV",
-        "playable": false,
-        "flag": "BLIND-SPOT"
-      },
-      {
-        "away": "Nebraska",
-        "home": "Iowa",
-        "cls": "FBS",
-        "model": -5.1,
-        "market": -3.5,
-        "edge": -1.6,
-        "side": "Iowa",
-        "dir": "FAV",
-        "playable": false,
-        "flag": ""
-      },
-      {
-        "away": "Toledo",
-        "home": "Ohio",
-        "cls": "FBS",
-        "model": 1.7,
-        "market": 3.0,
-        "edge": -1.3,
-        "side": "Ohio",
-        "dir": "DOG",
-        "playable": false,
-        "flag": ""
-      },
-      {
-        "away": "Air Force",
-        "home": "New Mexico",
-        "cls": "FBS",
-        "model": -7.7,
-        "market": -6.75,
-        "edge": -0.9,
-        "side": "New Mexico",
-        "dir": "FAV",
-        "playable": false,
-        "flag": ""
-      },
-      {
-        "away": "Temple",
-        "home": "Memphis",
-        "cls": "FBS",
-        "model": -18.3,
-        "market": -18.5,
-        "edge": 0.2,
-        "side": "Temple",
-        "dir": "DOG",
-        "playable": false,
-        "flag": "BLIND-SPOT"
-      }
-    ],
+    "today_count": 0,
+    "total_graded": 1278,
+    "board": [],
     "splits": [
       {
         "split": "FBS",
-        "record": "311-298",
-        "win_pct": 0.5106732348111659,
-        "n": 609
+        "record": "320-301",
+        "win_pct": 0.5152979066022544,
+        "n": 621
       },
       {
         "split": "FCS",
@@ -1855,24 +1698,24 @@
       },
       {
         "split": "FAV",
-        "record": "246-269",
-        "win_pct": 0.47766990291262135,
-        "n": 515
+        "record": "251-270",
+        "win_pct": 0.4817658349328215,
+        "n": 521
       },
       {
         "split": "DOG",
-        "record": "400-351",
-        "win_pct": 0.5326231691078562,
-        "n": 751
+        "record": "404-353",
+        "win_pct": 0.5336856010568032,
+        "n": 757
       }
     ],
-    "record": "646-620",
-    "win_pct": 0.5102685624012638,
-    "mae_model": 13.76864274570983,
-    "mae_market": 11.928627145085803
+    "record": "655-623",
+    "win_pct": 0.5125195618153364,
+    "mae_model": 13.717374517374518,
+    "mae_market": 11.89054054054054
   },
   "nfl": {
-    "today_count": 319,
+    "today_count": 295,
     "total_graded": 0,
     "board": [
       {
@@ -1880,8 +1723,8 @@
         "pos": "RB",
         "team": "BAL",
         "game": "BAL@HOU",
-        "p_td": 0.5984607649582523,
-        "fair": -149,
+        "p_td": 0.6043394376027974,
+        "fair": -152,
         "moved": false
       },
       {
@@ -1889,8 +1732,8 @@
         "pos": "WR",
         "team": "CIN",
         "game": "NO@CIN",
-        "p_td": 0.5906568292266168,
-        "fair": -144,
+        "p_td": 0.586941914706253,
+        "fair": -142,
         "moved": false
       },
       {
@@ -1898,8 +1741,8 @@
         "pos": "RB",
         "team": "JAX",
         "game": "TEN@JAX",
-        "p_td": 0.5371780572908295,
-        "fair": -116,
+        "p_td": 0.527154285908215,
+        "fair": -111,
         "moved": true
       },
       {
@@ -1907,17 +1750,8 @@
         "pos": "RB",
         "team": "CIN",
         "game": "NO@CIN",
-        "p_td": 0.5277091413601329,
-        "fair": -111,
-        "moved": false
-      },
-      {
-        "player": "Christian McCaffrey",
-        "pos": "RB",
-        "team": "SF",
-        "game": "SEA@SF",
-        "p_td": 0.5150826679877745,
-        "fair": -106,
+        "p_td": 0.5241119722533087,
+        "fair": -110,
         "moved": false
       },
       {
@@ -1925,8 +1759,17 @@
         "pos": "RB",
         "team": "MIA",
         "game": "NYJ@MIA",
-        "p_td": 0.4726303307872681,
-        "fair": 111,
+        "p_td": 0.4659546763021278,
+        "fair": 114,
+        "moved": false
+      },
+      {
+        "player": "Christian McCaffrey",
+        "pos": "RB",
+        "team": "SF",
+        "game": "SEA@SF",
+        "p_td": 0.4598966119474819,
+        "fair": 117,
         "moved": false
       },
       {
@@ -1943,35 +1786,8 @@
         "pos": "WR",
         "team": "KC",
         "game": "KC@LA",
-        "p_td": 0.4502461063945762,
-        "fair": 122,
-        "moved": false
-      },
-      {
-        "player": "Parker Washington",
-        "pos": "WR",
-        "team": "JAX",
-        "game": "TEN@JAX",
-        "p_td": 0.4389346227044228,
-        "fair": 127,
-        "moved": false
-      },
-      {
-        "player": "Quinshon Judkins",
-        "pos": "RB",
-        "team": "CLE",
-        "game": "LV@CLE",
-        "p_td": 0.4376038360613283,
-        "fair": 128,
-        "moved": false
-      },
-      {
-        "player": "Tee Higgins",
-        "pos": "WR",
-        "team": "CIN",
-        "game": "NO@CIN",
-        "p_td": 0.4365649091268924,
-        "fair": 129,
+        "p_td": 0.4456503656619511,
+        "fair": 124,
         "moved": false
       },
       {
@@ -1984,12 +1800,12 @@
         "moved": false
       },
       {
-        "player": "Harold Fannin Jr.",
-        "pos": "TE",
-        "team": "CLE",
-        "game": "LV@CLE",
-        "p_td": 0.4277381822574306,
-        "fair": 133,
+        "player": "Tee Higgins",
+        "pos": "WR",
+        "team": "CIN",
+        "game": "NO@CIN",
+        "p_td": 0.4332859168982325,
+        "fair": 130,
         "moved": false
       },
       {
@@ -1997,8 +1813,26 @@
         "pos": "RB",
         "team": "IND",
         "game": "NYG@IND",
-        "p_td": 0.4237933760119607,
-        "fair": 135,
+        "p_td": 0.4298853822954888,
+        "fair": 132,
+        "moved": false
+      },
+      {
+        "player": "Parker Washington",
+        "pos": "WR",
+        "team": "JAX",
+        "game": "TEN@JAX",
+        "p_td": 0.4298437184055877,
+        "fair": 132,
+        "moved": false
+      },
+      {
+        "player": "Quinshon Judkins",
+        "pos": "RB",
+        "team": "CLE",
+        "game": "LV@CLE",
+        "p_td": 0.4282612986625677,
+        "fair": 133,
         "moved": false
       },
       {
@@ -2011,30 +1845,21 @@
         "moved": false
       },
       {
+        "player": "Harold Fannin Jr.",
+        "pos": "TE",
+        "team": "CLE",
+        "game": "LV@CLE",
+        "p_td": 0.4185212917536862,
+        "fair": 138,
+        "moved": false
+      },
+      {
         "player": "Cam Skattebo",
         "pos": "RB",
         "team": "NYG",
         "game": "NYG@IND",
-        "p_td": 0.4156040494985975,
-        "fair": 140,
-        "moved": false
-      },
-      {
-        "player": "Kyren Williams",
-        "pos": "RB",
-        "team": "LA",
-        "game": "KC@LA",
-        "p_td": 0.407958543969342,
-        "fair": 145,
-        "moved": false
-      },
-      {
-        "player": "Ashton Jeanty",
-        "pos": "RB",
-        "team": "LV",
-        "game": "LV@CLE",
-        "p_td": 0.4055399380233354,
-        "fair": 146,
+        "p_td": 0.4114515491364701,
+        "fair": 143,
         "moved": false
       },
       {
@@ -2044,6 +1869,24 @@
         "game": "CAR@TB",
         "p_td": 0.4044174368835812,
         "fair": 147,
+        "moved": false
+      },
+      {
+        "player": "Kyren Williams",
+        "pos": "RB",
+        "team": "LA",
+        "game": "KC@LA",
+        "p_td": 0.3940802794039786,
+        "fair": 153,
+        "moved": false
+      },
+      {
+        "player": "Ashton Jeanty",
+        "pos": "RB",
+        "team": "LV",
+        "game": "LV@CLE",
+        "p_td": 0.3934975673786651,
+        "fair": 154,
         "moved": false
       },
       {
@@ -2060,62 +1903,8 @@
         "pos": "RB",
         "team": "NYJ",
         "game": "NYJ@MIA",
-        "p_td": 0.3779454735571856,
-        "fair": 164,
-        "moved": false
-      },
-      {
-        "player": "Mike Evans",
-        "pos": "WR",
-        "team": "SF",
-        "game": "SEA@SF",
-        "p_td": 0.3695967959172672,
-        "fair": 170,
-        "moved": true
-      },
-      {
-        "player": "Woody Marks",
-        "pos": "RB",
-        "team": "HOU",
-        "game": "BAL@HOU",
-        "p_td": 0.3692620354521965,
-        "fair": 170,
-        "moved": false
-      },
-      {
-        "player": "RJ Harvey",
-        "pos": "RB",
-        "team": "DEN",
-        "game": "DEN@PIT",
-        "p_td": 0.3674990393855399,
-        "fair": 172,
-        "moved": false
-      },
-      {
-        "player": "Trevor Lawrence",
-        "pos": "QB",
-        "team": "JAX",
-        "game": "TEN@JAX",
-        "p_td": 0.3665100117549982,
-        "fair": 172,
-        "moved": false
-      },
-      {
-        "player": "Kenneth Walker III",
-        "pos": "RB",
-        "team": "KC",
-        "game": "KC@LA",
-        "p_td": 0.3464462252576332,
-        "fair": 188,
-        "moved": true
-      },
-      {
-        "player": "Nico Collins",
-        "pos": "WR",
-        "team": "HOU",
-        "game": "BAL@HOU",
-        "p_td": 0.3437960139501622,
-        "fair": 190,
+        "p_td": 0.3820985979376268,
+        "fair": 161,
         "moved": false
       },
       {
@@ -2123,17 +1912,62 @@
         "pos": "WR",
         "team": "SEA",
         "game": "SEA@SF",
-        "p_td": 0.3421307311043114,
-        "fair": 192,
+        "p_td": 0.3725735305395472,
+        "fair": 168,
         "moved": false
+      },
+      {
+        "player": "Woody Marks",
+        "pos": "RB",
+        "team": "HOU",
+        "game": "BAL@HOU",
+        "p_td": 0.3725616118949091,
+        "fair": 168,
+        "moved": false
+      },
+      {
+        "player": "Trevor Lawrence",
+        "pos": "QB",
+        "team": "JAX",
+        "game": "TEN@JAX",
+        "p_td": 0.3584156311036306,
+        "fair": 179,
+        "moved": false
+      },
+      {
+        "player": "Nico Collins",
+        "pos": "WR",
+        "team": "HOU",
+        "game": "BAL@HOU",
+        "p_td": 0.3469346925430889,
+        "fair": 188,
+        "moved": false
+      },
+      {
+        "player": "Kenneth Walker III",
+        "pos": "RB",
+        "team": "KC",
+        "game": "KC@LA",
+        "p_td": 0.3425668301166925,
+        "fair": 191,
+        "moved": true
       },
       {
         "player": "David Montgomery",
         "pos": "RB",
         "team": "HOU",
         "game": "BAL@HOU",
-        "p_td": 0.3301324185933441,
-        "fair": 202,
+        "p_td": 0.3331800734741215,
+        "fair": 200,
+        "moved": true
+      },
+      {
+        "player": "Mike Evans",
+        "pos": "WR",
+        "team": "SF",
+        "game": "SEA@SF",
+        "p_td": 0.3247594860358878,
+        "fair": 207,
         "moved": true
       },
       {
@@ -2141,17 +1975,8 @@
         "pos": "RB",
         "team": "NE",
         "game": "NE@LAC",
-        "p_td": 0.3157822437821289,
-        "fair": 216,
-        "moved": false
-      },
-      {
-        "player": "Brian Thomas Jr.",
-        "pos": "WR",
-        "team": "JAX",
-        "game": "TEN@JAX",
-        "p_td": 0.3157788263344055,
-        "fair": 216,
+        "p_td": 0.320414073434548,
+        "fair": 212,
         "moved": false
       },
       {
@@ -2159,53 +1984,17 @@
         "pos": "QB",
         "team": "NYG",
         "game": "NYG@IND",
-        "p_td": 0.312557277843479,
-        "fair": 219,
+        "p_td": 0.3091529659413038,
+        "fair": 223,
         "moved": false
       },
       {
-        "player": "J.K. Dobbins",
-        "pos": "RB",
-        "team": "DEN",
-        "game": "DEN@PIT",
-        "p_td": 0.3065403690795727,
-        "fair": 226,
-        "moved": false
-      },
-      {
-        "player": "Justin Fields",
-        "pos": "QB",
-        "team": "KC",
-        "game": "KC@LA",
-        "p_td": 0.3054431870126117,
-        "fair": 227,
-        "moved": true
-      },
-      {
-        "player": "George Kittle",
-        "pos": "TE",
-        "team": "SF",
-        "game": "SEA@SF",
-        "p_td": 0.3047132833281408,
-        "fair": 228,
-        "moved": false
-      },
-      {
-        "player": "Puka Nacua",
+        "player": "Brian Thomas Jr.",
         "pos": "WR",
-        "team": "LA",
-        "game": "KC@LA",
-        "p_td": 0.3009791777749317,
-        "fair": 232,
-        "moved": false
-      },
-      {
-        "player": "DK Metcalf",
-        "pos": "WR",
-        "team": "PIT",
-        "game": "DEN@PIT",
-        "p_td": 0.2997487571882773,
-        "fair": 233,
+        "team": "JAX",
+        "game": "TEN@JAX",
+        "p_td": 0.3085193549984973,
+        "fair": 224,
         "moved": false
       },
       {
@@ -2213,8 +2002,17 @@
         "pos": "WR",
         "team": "NE",
         "game": "NE@LAC",
-        "p_td": 0.2994527221560294,
-        "fair": 233,
+        "p_td": 0.3039012817673825,
+        "fair": 229,
+        "moved": true
+      },
+      {
+        "player": "Justin Fields",
+        "pos": "QB",
+        "team": "KC",
+        "game": "KC@LA",
+        "p_td": 0.3019117194340814,
+        "fair": 231,
         "moved": true
       },
       {
@@ -2227,12 +2025,57 @@
         "moved": false
       },
       {
+        "player": "AJ Barner",
+        "pos": "TE",
+        "team": "SEA",
+        "game": "SEA@SF",
+        "p_td": 0.2913602807256886,
+        "fair": 243,
+        "moved": false
+      },
+      {
         "player": "Samaje Perine",
         "pos": "RB",
         "team": "CIN",
         "game": "NO@CIN",
-        "p_td": 0.2934420705195388,
-        "fair": 240,
+        "p_td": 0.2909553503642594,
+        "fair": 243,
+        "moved": false
+      },
+      {
+        "player": "Puka Nacua",
+        "pos": "WR",
+        "team": "LA",
+        "game": "KC@LA",
+        "p_td": 0.2898267872013186,
+        "fair": 245,
+        "moved": false
+      },
+      {
+        "player": "Travis Etienne",
+        "pos": "RB",
+        "team": "NO",
+        "game": "NO@CIN",
+        "p_td": 0.2861167224582203,
+        "fair": 249,
+        "moved": true
+      },
+      {
+        "player": "Jalen McMillan",
+        "pos": "WR",
+        "team": "TB",
+        "game": "CAR@TB",
+        "p_td": 0.2851758270035961,
+        "fair": 250,
+        "moved": false
+      },
+      {
+        "player": "Dalton Schultz",
+        "pos": "TE",
+        "team": "HOU",
+        "game": "BAL@HOU",
+        "p_td": 0.2843058087950801,
+        "fair": 251,
         "moved": false
       }
     ],
@@ -2884,18 +2727,18 @@
       },
       {
         "model": "College FB spread",
-        "today": 13,
-        "graded": 1266,
+        "today": 0,
+        "graded": 1278,
         "metric": "ATS",
-        "value": 0.5102685624012638,
+        "value": 0.5125195618153364,
         "baseline": 0.5238,
-        "edge_pct": -1.3531437598736207,
-        "note": "MAE 13.77 vs market 11.93",
-        "verdict": "646-620"
+        "edge_pct": -1.1280438184663621,
+        "note": "MAE 13.72 vs market 11.89",
+        "verdict": "655-623"
       },
       {
         "model": "NFL anytime TD",
-        "today": 319,
+        "today": 295,
         "graded": 0,
         "metric": "AUC",
         "value": 0.7370921803740497,
@@ -2960,8 +2803,8 @@
         "verdict": "calibrated, never priced"
       }
     ],
-    "total_today": 332,
-    "total_graded": 30969,
+    "total_today": 295,
+    "total_graded": 30981,
     "model_count": 11
   }
 }
